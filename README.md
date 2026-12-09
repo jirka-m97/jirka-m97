@@ -1,39 +1,29 @@
 ## Hi, I'm Jiří
 
-**Researcher and data analyst in environmental sciences, focused on applied ecology.**
+I'm a researcher working on data analysis in environmental sciences, mostly in applied ecology.
 
-### Environmental monitoring & blue-green infrastructure
+Most of my work is environmental monitoring, both in towns and in the open landscape.
+I look at how blue-green infrastructure, such as green roofs, green facades or rainwater
+and greywater reuse, actually performs over the long term. That means taking care of the
+whole chain, from sensors in the field and PLCs talking to each other, through storing the
+time series, to the analysis itself.
 
-- Environmental monitoring of both built-up urban areas and the open landscape.
-- Long-term evaluation of how effective implemented blue-green infrastructure
-  elements are, e.g. green roofs and facades or rainwater and greywater reuse.
-- The full data chain from sensors to results: field sensors, **PLC** and
-  communication between devices, time-series databases, data processing and
-  analysis.
+Alongside that I'm building a lab setup for plant phenotyping. I mainly use it to test how
+microbial biopreparations affect plants. An RGB camera and a multispectral camera system
+sit on a robotic arm with a turntable. From the images I build 3D models of the plants
+with photogrammetry, map the multispectral data (NDVI) onto them and study plant vitality
+and morphology on the model.
 
-### Plant phenotyping apparatus
+### Projects
 
-In parallel, I develop a laboratory apparatus for non-destructive plant
-phenotyping, mainly to **evaluate the effects of microbial-based biopreparations**
-on plants.
+- [plant-phenotyping-pipeline](https://github.com/jirka-m97/plant-phenotyping-pipeline):
+  software for the phenotyping setup. It covers camera and robot control, multispectral
+  processing, 3D reconstruction in Metashape and NDVI mapped onto 3D models.
+- [robot-dreams-courses](https://github.com/jirka-m97/robot-dreams-courses):
+  course work on LLM agents and on Python in industrial automation. One of the agents
+  answers questions about monitoring data from a building with blue-green infrastructure.
+- [engeto-data-academy](https://github.com/jirka-m97/engeto-data-academy):
+  projects from the ENGETO courses in SQL, Power BI and Python.
 
-- **Sensors:** an RGB camera and a multispectral camera system (RGB + NIR) on a
-  robotic arm with a motorised turntable.
-- **Photogrammetry & 3D modelling:** 3D reconstruction of plants from image series.
-- **3D multispectral mapping:** NDVI and other multispectral data mapped onto the 3D
-  model to study plant vitality and morphology in three dimensions.
-
-### Featured projects
-
-| Project | What it is | Tech |
-|---------|------------|------|
-| [plant-phenotyping-pipeline](https://github.com/jirka-m97/plant-phenotyping-pipeline) | Software for the phenotyping platform: camera and robot control, multispectral processing, NDVI, photogrammetric 3D reconstruction and 3D NDVI mapping (UCT Prague). | Python, MATLAB, Arduino, Metashape API |
-| [robot-dreams-courses](https://github.com/jirka-m97/robot-dreams-courses) | LLM agents, including a SCADA agent over the monitoring data of a building with blue-green infrastructure, and Python for industrial automation. | Python, LangChain, LangGraph, LangFlow, Docker, MongoDB |
-| [engeto-data-academy](https://github.com/jirka-m97/engeto-data-academy) | Data analysis projects: SQL analysis, a Power BI report, a web scraper and Python basics. | Python, SQL, Power BI |
-
-### Tools
-
-**Data:** Python · MATLAB · SQL · Power BI · time-series databases\
-**Monitoring & hardware:** PLC · sensor networks · SCADA · Arduino · robotic arm control\
-**Imaging & 3D:** multispectral imaging · photogrammetry (Agisoft Metashape) · 3D modelling\
-**Other:** Docker · LangChain / LangGraph · Git
+For data I mostly use Python, MATLAB, SQL and Power BI. On the monitoring side I work with
+PLCs, sensor networks and SCADA, and for 3D reconstruction I use Agisoft Metashape.
